@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  anchor-name: --anchor;
+  background-color: #111;
+}
+main .box {
+  height: 50px;
+  width: 100px;
+  color: black;
+  z-index: 9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main .box:hover {
+  anchor-name: --anchor;
+}
+main .anchor {
+  background-color: white;
+  border-radius: 5px;
+  position: absolute;
+  position-anchor: --anchor;
+  bottom: anchor(bottom);
+  left: anchor(left);
+  top: anchor(top);
+  right: anchor(right);
+  transition: all 0.5s linear;
+  pointer-events: none;
+}/*# sourceMappingURL=style.css.map */
